@@ -1,1 +1,0 @@
-Here the team will discuss the approach for the yaml definition
